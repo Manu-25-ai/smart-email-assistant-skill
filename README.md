@@ -1,5 +1,8 @@
 
 # Smart Email Assistant
+<p align="center">
+  <img src="assets/AI Smart Email Assistant Badge.png" alt="Smart Email Assistant Logo" width="180">
+</p>
 
 ![Version](https://img.shields.io/badge/Version-1.0.0-blue)
 ![Status](https://img.shields.io/badge/Status-Published-success)
@@ -52,6 +55,47 @@ Multiple operations can be performed within a single request, including:
 - Summarization followed by translation
 - Security assessment with sensitive data protection
 - Email rewriting with privacy-aware processing
+
+
+## Product Showcase
+
+### Live Marketplace Listing
+
+Smart Email Assistant v1.0.0 is published on Agensi Marketplace and available for free.
+
+![Agensi Marketplace Listing](assets/Product_Listing.png)
+
+## Functional Demonstrations
+
+The following screenshots demonstrate actual skill outputs generated during functional testing using OpenAI Codex CLI.
+
+### 1. Preliminary Phishing Analysis
+
+Identifies potential phishing indicators, suspicious credential requests, impersonation patterns, urgency tactics, and recommended safety actions.
+
+![Phishing Analysis](assets/01_Phishing_Analysis.png)
+
+### 2. Sensitive Data Detection and Redaction
+
+Identifies sensitive information and masks credentials and personal information in supplied email content.
+
+![Sensitive Data Redaction](assets/02-Sensitive-Data-Redaction.png)
+
+### 3. Combined Workflow
+
+Demonstrates multiple email operations within a single request, including redaction, summarization, and translation.
+
+![Combined Workflow](assets/03-Combined-Workflow.png)
+
+### 4. Professional Email Composition
+
+Generates structured, context-aware professional emails based on user requirements.
+
+![Email Composition](assets/04-Professional-Email-Drafting.png)
+
+> These demonstrations use illustrative test inputs. Security assessments are preliminary and depend on the supplied content and host AI model.
+
+---
 
 ## System Architecture
 
