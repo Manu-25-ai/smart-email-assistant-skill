@@ -207,6 +207,16 @@ Host agent requirements may vary.
 
 **[Access the published skill](https://www.agensi.io/skills/smart-email-assistant)**
 
+## Technical Documentation
+
+For a deeper understanding of the architecture, security design,
+and testing methodology, explore the following documents:
+
+- [System Architecture and Security Design](docs/architecture.md)
+- [Testing and Validation Report](docs/testing-report.md)
+
+---
+
 ## Future Roadmap
 
 - Expand adversarial security testing
